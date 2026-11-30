@@ -1,0 +1,12 @@
+[
+  {
+    "file": "export-note.txt",
+    "url": "https://raw.githubusercontent.com/steven-van-opus/ct-download-ledger/main/examples/export-note.txt",
+    "sha256": "ce9c208965f66699468709338839d3f276c306fd1742599f7cd0dfa502aeadac"
+  },
+  {
+    "file": "palette.txt",
+    "url": "https://raw.githubusercontent.com/steven-van-opus/ct-download-ledger/main/examples/palette.txt",
+    "sha256": "c2a73b951cd3be2fc6d4da3400af7c02a5098ab982bbed7ac0ac860853fd15b0"
+  }
+]
